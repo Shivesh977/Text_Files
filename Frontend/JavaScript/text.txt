@@ -74,6 +74,7 @@ var clsss=documnet.querySelector(.class_name) # for  class
 
 var a = documnet.querySelector('h1')
 a.innerHTML="change"    # to change innerhtml 
+a.textContent="change"  # to change text 
 
 ### Changing css 
 a.style.color='black' # to change css a.style.property 
@@ -85,3 +86,32 @@ h1.addEventListner('click',function(){  # h1 pe add event listner lgaya hai..jb 
     h1.innerHTML="changed"
     h1.style.color='black'
 })
+
+
+#### Common dom elements 
+1:"click"
+2:"dblclick" : double click 
+3:"mouseover" : occurs when mouse moves over an elment 
+4:"keydown" : occurs when keyboard key is pressed down 
+5:"change" : Occurs when the value of an input/select changes and is committed.
+     eg : let inp = document.querySelector("#name");
+            inp.addEventListener("change", function() {
+                console.log("Value changed:", inp.value);
+            });
+
+
+### selecting multiple elements at a single time 
+    ->by default it selects first elemnt 
+     eg: we have multiple h1...then it will take first h1 and functions will be applied on that 
+
+    ->To select multiple elements 
+        var h=document.querySelectorAll("h1")
+        h.forEach(function(e){
+            console.log(e)
+        })
+
+
+#### selecting element by id 
+var box = document.getElementbyId("id_name")
+
+var box = document.getElementbyClassName("class_name")

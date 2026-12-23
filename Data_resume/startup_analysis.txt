@@ -1,0 +1,20 @@
+1:We have a dataset about startup..name,sector,investor,amount of funding 
+
+######### KPI
+1:Total amount inveseted 
+2:Average ticket size 
+3:Max amount inveseted
+4:Total funded startup
+
+
+####### Data cleaning 
+1:Data import 
+2:Data cleaning : removing / filling  missing values , removing outliers if any ,converting amount into one unit 
+
+
+
+######### Features 
+1:Shows trend month by month 
+2:Pick invester and see their latest deals : investment domain,biggest investment
+3:year on year investment 
+4:Info about particular startup
