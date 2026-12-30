@@ -1,0 +1,35 @@
+1:How to check version of git 
+    ->In terminal: git --version
+
+2:What is repo:  collection of files and directories that are stored together  : container that holds all our code 
+    ->git status : 
+
+3:Tell git at global level your name and email  , it saves it  
+    ->git config -- global user.email "your-email@example.com"
+    ->git config -- global user.name "Your Name"
+
+4:git config --list : Shows us all the settings that we have changed 
+
+5:Creating repo 
+    ->git status  : tells current situation 
+    ->git init : initalize git  : tracking has been started  .... in git practise folder now we are only tracking folder ONE ..Folder {TWO,THREE,FOUR} are not being tracked 
+
+
+6:Usual flow of git (when working on project ) 
+->General 
+    -> Write(write code etc) ---> add ---> commit 
+->In depth 
+    ->git init -->>|working directory| -->>git add -->>|Staging area| -->>git commit -->>|Repo|  -->> git push -->>|Git hub|
+
+
+7:Staging area  :A place where you prepare and select files before permanently saving them in Git history using a commit. What files to be uploaded  
+    ->git add <file_name_1> <file_name_2> etc  or git add . : to include all files of the current folder 
+
+8:Commit : 
+    ->git commit -m "message"
+
+9: git log : tells history of our repo 
+
+
+
+10:git ignore
